@@ -1,0 +1,33 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output
+/bin/
+/dist/
+linkedin-profile-api
+*.exe
+
+# Go
+*.test
+*.out
+coverage.txt
+vendor/
+
+# Local scratch / captured upstream responses
+/tmp/
+/scratch/
+*.local.json
+*.har
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local (per-developer) settings
+.claude/settings.local.json
